@@ -1,0 +1,501 @@
+MaSV,TenSV,Khoa,GioiTinh,TinChi,DiemTL,CTXH,TiengAnh,RenLuyen
+DH5170001,Phan Thị Em,Xây Dựng,Nam,136,1.7043524,16,Đạt,61
+DH5240002,Phan Văn Hương,Kinh Tế,Nam,77,2.0201397,1,Đạt,65
+DH5180003,Huỳnh Thị An,Luật,Nữ,127,2.1456552,19,Đạt,50
+DH5210004,Phạm Văn Yến,Điện Tử,Nữ,59,3.2285295,30,Đạt,93
+DH5220005,Lý Hùng,Kinh Tế,Nam,122,1.8516004,27,Chưa Đạt,50
+DH5210006,Nguyễn Dũng,Du Lịch,Nam,54,3.9014053,30,Đạt,94
+DH5210007,Đặng Khánh,Ngôn Ngữ Anh,Nam,66,2.9352083,10,Đạt,93
+DH5150008,Lê Thị Em,Kinh Tế,Nam,120,2.331564,13,Đạt,75
+DH5180009,Vũ Văn Em,Ngôn Ngữ Anh,Nam,135,2.8665996,28,Đạt,86
+DH5190010,Hồ Em,Du Lịch,Nam,149,3.3681972,25,Đạt,89
+DH5240011,Lê Dũng,Ngôn Ngữ Anh,Nam,63,3.9725058,6,Đạt,89
+DH5240012,Nguyễn Lan,Du Lịch,Nam,88,2.505924,27,Chưa Đạt,79
+DH5150013,Đặng Thị Sơn,Luật,Nam,120,2.0846667,20,Đạt,61
+DH5180014,Lê Thị Nhi,Ngôn Ngữ Anh,Nam,126,1.911824,26,Chưa Đạt,77
+DH5220015,Võ Thị Lan,Luật,Nữ,66,3.636661,8,Đạt,85
+DH5200016,Bùi Văn Bình,Ngôn Ngữ Anh,Nữ,83,3.7556934,8,Chưa Đạt,96
+DH5180017,Trần Khánh,Điện Tử,Nam,101,3.7924013,1,Đạt,97
+DH5240018,Hoàng Minh,Luật,Nam,113,2.1096194,16,Chưa Đạt,58
+DH5230019,Vũ Thị Tùng,Ngôn Ngữ Anh,Nam,126,2.332604,10,Đạt,61
+DH5200020,Ngô Thị Hùng,Ngôn Ngữ Anh,Nữ,98,2.6932259,11,Chưa Đạt,88
+DH5150021,Nguyễn Văn Dũng,CNTT,Nữ,126,1.5279737,17,Đạt,64
+DH5200022,Đỗ Thị Vy,Điện Tử,Nữ,103,2.3605716,8,Chưa Đạt,77
+DH5190023,Lê Thị Bình,Kinh Tế,Nam,113,3.589663,10,Chưa Đạt,92
+DH5190024,Huỳnh Châu,Xây Dựng,Nữ,125,2.4536843,21,Đạt,79
+DH5190025,Trần Thị Tùng,Du Lịch,Nam,144,2.0087645,0,Đạt,67
+DH5220026,Huỳnh Yến,Du Lịch,Nữ,96,1.9860966,21,Đạt,66
+DH5170027,Trần Tuấn,Xây Dựng,Nam,107,3.6771462,27,Đạt,88
+DH5200028,Ngô Văn Nhi,Du Lịch,Nam,48,3.067497,5,Chưa Đạt,83
+DH5160029,Nguyễn Văn Sơn,Điện Tử,Nam,126,2.1218994,0,Chưa Đạt,58
+DH5160030,Phạm Văn Nhi,Xây Dựng,Nam,114,2.0377493,21,Chưa Đạt,63
+DH5180031,Lê Thị Phát,Xây Dựng,Nữ,101,3.9849672,3,Chưa Đạt,85
+DH5160032,Trần Em,Luật,Nam,115,2.9450238,2,Đạt,79
+DH5200033,Hoàng Thị Tuấn,Xây Dựng,Nữ,119,3.538228,8,Chưa Đạt,96
+DH5190034,Nguyễn Văn Lan,Luật,Nữ,133,2.7786727,8,Đạt,93
+DH5220035,Đỗ Văn Nhi,Luật,Nữ,52,3.5423641,28,Đạt,91
+DH5240036,Bùi Lan,Du Lịch,Nữ,38,2.7527356,30,Đạt,82
+DH5240037,Vũ Lan,Ngôn Ngữ Anh,Nữ,34,2.6352932,20,Chưa Đạt,86
+DH5230038,Lý Thị Sơn,Luật,Nam,77,1.9305801,14,Chưa Đạt,76
+DH5230039,Phạm Châu,Du Lịch,Nam,42,2.1727557,20,Chưa Đạt,63
+DH5150040,Nguyễn Giang,Luật,Nam,143,3.5852005,8,Chưa Đạt,96
+DH5150041,Vũ Tuấn,Kinh Tế,Nam,147,1.5398381,9,Đạt,65
+DH5240042,Ngô Thị An,Xây Dựng,Nữ,52,3.4030666,21,Đạt,99
+DH5190043,Hồ Văn Hùng,Ngôn Ngữ Anh,Nữ,114,2.907786,15,Chưa Đạt,95
+DH5240044,Dương Thị Tuấn,Kinh Tế,Nam,125,1.9621702,11,Đạt,78
+DH5200045,Võ Văn Khánh,Luật,Nữ,101,1.7253964,16,Chưa Đạt,76
+DH5230046,Đặng Tuấn,Điện Tử,Nam,129,1.8470498,15,Đạt,61
+DH5170047,Võ Thị Hương,Xây Dựng,Nam,105,2.908598,15,Đạt,72
+DH5150048,Võ Yến,Luật,Nam,146,2.305072,28,Đạt,59
+DH5180049,Bùi Thị Yến,Xây Dựng,Nam,134,2.2255154,12,Chưa Đạt,75
+DH5200050,Lê Hương,Du Lịch,Nam,106,3.999133,22,Chưa Đạt,96
+DH5240051,Nguyễn Nhi,Kinh Tế,Nam,62,2.7673898,4,Chưa Đạt,86
+DH5220052,Phạm Châu,Kinh Tế,Nữ,116,3.172194,26,Đạt,86
+DH5230053,Đặng Thị Minh,Luật,Nữ,64,2.6481547,17,Đạt,70
+DH5200054,Lê Tùng,Du Lịch,Nam,36,3.4086905,22,Chưa Đạt,98
+DH5230055,Trần Tùng,Điện Tử,Nữ,40,2.1872964,9,Đạt,58
+DH5210056,Nguyễn Văn Yến,Luật,Nữ,58,1.656868,9,Đạt,79
+DH5220057,Trần Nhi,Ngôn Ngữ Anh,Nữ,121,1.8018117,13,Đạt,51
+DH5210058,Đặng Vy,Xây Dựng,Nam,106,3.2644677,10,Đạt,89
+DH5160059,Dương Thị Quân,Điện Tử,Nữ,118,3.1636438,17,Đạt,73
+DH5180060,Phan Giang,Điện Tử,Nam,132,3.477941,9,Chưa Đạt,99
+DH5190061,Lê Quân,Điện Tử,Nam,101,3.368919,6,Chưa Đạt,85
+DH5240062,Vũ Văn Minh,CNTT,Nam,87,2.6625023,17,Đạt,78
+DH5190063,Lý Văn Nhi,Kinh Tế,Nữ,104,2.414625,9,Đạt,55
+DH5190064,Lý Quân,Luật,Nam,113,1.9168369,4,Đạt,62
+DH5190065,Trần Lan,Điện Tử,Nữ,131,3.1870584,16,Chưa Đạt,79
+DH5210066,Bùi Văn Hương,Điện Tử,Nữ,67,2.282149,17,Chưa Đạt,71
+DH5200067,Vũ Thị Khánh,Xây Dựng,Nam,123,2.9344409,3,Đạt,93
+DH5160068,Vũ Thị Vy,Điện Tử,Nữ,114,1.880502,12,Đạt,64
+DH5230069,Phan Vy,Du Lịch,Nữ,74,3.3235416,18,Đạt,96
+DH5190070,Đặng Thị Minh,Luật,Nữ,146,3.5620198,15,Đạt,99
+DH5190071,Lý Thị Sơn,Kinh Tế,Nam,101,2.6669576,9,Đạt,88
+DH5230072,Võ Thị Vy,Kinh Tế,Nữ,56,3.4945326,20,Chưa Đạt,93
+DH5160073,Bùi Nhi,Kinh Tế,Nữ,125,3.753904,23,Chưa Đạt,93
+DH5210074,Hoàng Thị Em,CNTT,Nam,110,3.5926235,16,Đạt,92
+DH5200075,Phạm Thị Giang,Ngôn Ngữ Anh,Nữ,113,3.9229217,3,Chưa Đạt,86
+DH5190076,Dương Thị Khánh,Ngôn Ngữ Anh,Nam,115,2.7557817,29,Đạt,85
+DH5170077,Trần Văn Nhi,CNTT,Nam,116,3.0798569,7,Đạt,79
+DH5150078,Nguyễn Yến,Điện Tử,Nam,123,3.5675132,21,Đạt,97
+DH5240079,Võ Văn Yến,Kinh Tế,Nam,40,2.788786,28,Chưa Đạt,80
+DH5230080,Lý Thị Tuấn,Kinh Tế,Nữ,116,2.3987412,12,Chưa Đạt,59
+DH5230081,Nguyễn Văn Hùng,CNTT,Nam,85,2.8472447,27,Chưa Đạt,79
+DH5200082,Huỳnh An,Điện Tử,Nữ,62,1.759729,15,Đạt,59
+DH5220083,Huỳnh Văn Vy,Luật,Nữ,44,3.4001884,12,Chưa Đạt,97
+DH5180084,Vũ Văn Hương,Du Lịch,Nữ,108,1.7549961,27,Chưa Đạt,77
+DH5230085,Lê Văn Tùng,CNTT,Nữ,47,3.1495576,4,Đạt,89
+DH5230086,Hoàng Thị Hương,Kinh Tế,Nam,105,2.6153367,27,Đạt,81
+DH5160087,Lê Yến,Du Lịch,Nữ,120,2.578131,29,Chưa Đạt,81
+DH5150088,Võ Khánh,Điện Tử,Nữ,132,2.5100486,11,Chưa Đạt,80
+DH5180089,Lý Yến,Xây Dựng,Nam,118,2.8275423,11,Chưa Đạt,86
+DH5160090,Lê Tùng,Du Lịch,Nữ,119,1.6808621,26,Đạt,69
+DH5220091,Huỳnh Văn Châu,Luật,Nữ,120,3.45091,8,Đạt,96
+DH5230092,Võ Thị Lan,Điện Tử,Nam,33,2.8868093,21,Đạt,70
+DH5180093,Dương Văn Tuấn,Điện Tử,Nữ,147,3.2004592,24,Chưa Đạt,89
+DH5160094,Trần Dũng,Xây Dựng,Nam,120,1.7064116,19,Chưa Đạt,57
+DH5210095,Vũ Văn Hùng,Luật,Nam,86,2.3098402,21,Đạt,55
+DH5210096,Vũ Văn Giang,Xây Dựng,Nữ,121,3.41005,22,Chưa Đạt,88
+DH5230097,Lý Khánh,Kinh Tế,Nam,93,2.3895354,15,Chưa Đạt,79
+DH5200098,Võ Văn Nhi,Điện Tử,Nữ,66,3.3912826,8,Đạt,86
+DH5150099,Trần Văn Hùng,Luật,Nam,111,3.5718184,28,Đạt,95
+DH5220100,Trần Thị Giang,Xây Dựng,Nam,127,3.031115,16,Đạt,80
+DH5160101,Dương Văn Em,CNTT,Nữ,121,2.9191556,26,Chưa Đạt,94
+DH5240102,Nguyễn Văn Dũng,CNTT,Nam,45,2.3638544,15,Chưa Đạt,77
+DH5160103,Vũ Thị Phát,Ngôn Ngữ Anh,Nam,121,3.346781,14,Đạt,92
+DH5240104,Vũ Thị Quân,Điện Tử,Nữ,119,2.5171962,21,Chưa Đạt,89
+DH5240105,Lê Văn Phát,Du Lịch,Nam,81,3.4063416,18,Đạt,96
+DH5220106,Vũ Văn Bình,Du Lịch,Nữ,122,2.1125612,21,Chưa Đạt,56
+DH5170107,Hoàng Văn Minh,Kinh Tế,Nữ,111,2.7330933,6,Chưa Đạt,72
+DH5190108,Phan Văn Yến,Luật,Nam,102,2.6344526,5,Chưa Đạt,80
+DH5220109,Lê Văn Châu,Kinh Tế,Nam,42,3.2740655,2,Chưa Đạt,89
+DH5230110,Bùi Sơn,Luật,Nam,49,3.2097423,14,Đạt,87
+DH5200111,Đặng Thị Nhi,Luật,Nữ,84,2.588922,12,Chưa Đạt,84
+DH5170112,Nguyễn Thị Tùng,CNTT,Nam,134,2.7792873,17,Chưa Đạt,90
+DH5160113,Lê Văn Dũng,Kinh Tế,Nam,114,2.548946,24,Chưa Đạt,70
+DH5230114,Trần Minh,Luật,Nữ,76,2.2951655,23,Đạt,58
+DH5240115,Nguyễn Thị Phát,CNTT,Nam,81,2.1526394,29,Đạt,63
+DH5180116,Phan An,Kinh Tế,Nam,104,3.837069,8,Đạt,87
+DH5180117,Dương Văn Nhi,Xây Dựng,Nam,104,1.9288687,25,Chưa Đạt,52
+DH5150118,Huỳnh Khánh,Kinh Tế,Nữ,138,2.4110222,0,Chưa Đạt,78
+DH5240119,Hồ Sơn,Xây Dựng,Nam,74,2.0103025,16,Chưa Đạt,78
+DH5200120,Phạm Thị Dũng,Kinh Tế,Nam,63,2.172599,1,Chưa Đạt,57
+DH5180121,Ngô Thị Sơn,Luật,Nữ,131,3.931086,8,Đạt,97
+DH5160122,Hồ An,Luật,Nam,124,1.9051895,22,Chưa Đạt,68
+DH5180123,Nguyễn Văn Dũng,CNTT,Nam,110,2.5332546,15,Đạt,84
+DH5190124,Đặng Dũng,Luật,Nữ,130,2.281619,10,Đạt,73
+DH5200125,Bùi Lan,Xây Dựng,Nam,126,1.5563347,2,Đạt,60
+DH5200126,Võ Thị Yến,Xây Dựng,Nữ,86,2.244558,21,Đạt,76
+DH5210127,Huỳnh Văn Nhi,Ngôn Ngữ Anh,Nam,126,2.0338984,1,Đạt,64
+DH5170128,Đỗ Thị Tùng,Ngôn Ngữ Anh,Nam,137,3.7576566,5,Đạt,99
+DH5170129,Bùi Thị Hùng,Du Lịch,Nam,102,1.5295241,8,Chưa Đạt,65
+DH5150130,Đặng Yến,Luật,Nam,150,3.2052207,26,Đạt,89
+DH5150131,Vũ Văn Hùng,Điện Tử,Nữ,112,2.0126865,22,Chưa Đạt,52
+DH5230132,Bùi Thị Lan,Điện Tử,Nữ,33,3.8535063,15,Đạt,95
+DH5220133,Bùi Hùng,Ngôn Ngữ Anh,Nữ,72,2.30254,1,Đạt,55
+DH5160134,Huỳnh Thị Giang,Kinh Tế,Nữ,130,2.03132,18,Chưa Đạt,63
+DH5170135,Hoàng Thị Giang,Điện Tử,Nam,101,2.4943738,27,Đạt,57
+DH5200136,Lý Tùng,Ngôn Ngữ Anh,Nam,112,2.5416436,7,Chưa Đạt,86
+DH5240137,Lý Văn Vy,CNTT,Nam,52,2.6297097,0,Chưa Đạt,81
+DH5240138,Lý Tùng,Kinh Tế,Nam,57,3.7793505,25,Đạt,97
+DH5170139,Lý Hương,Điện Tử,Nữ,122,3.5765824,25,Chưa Đạt,96
+DH5150140,Đỗ An,Luật,Nữ,145,2.6028647,22,Đạt,91
+DH5240141,Lý Nhi,Du Lịch,Nam,110,2.1514773,28,Chưa Đạt,70
+DH5200142,Dương Văn Vy,Kinh Tế,Nam,49,3.189714,9,Chưa Đạt,91
+DH5220143,Ngô Văn Sơn,Điện Tử,Nữ,56,2.4387245,20,Đạt,78
+DH5150144,Võ Văn Lan,Điện Tử,Nữ,118,2.8974562,24,Chưa Đạt,85
+DH5150145,Huỳnh Văn Quân,Du Lịch,Nữ,143,3.5468345,30,Đạt,94
+DH5220146,Bùi Thị Bình,Du Lịch,Nữ,113,1.5523231,22,Chưa Đạt,55
+DH5190147,Phạm Thị Tuấn,Điện Tử,Nam,145,3.1843276,23,Chưa Đạt,73
+DH5210148,Phạm Văn Yến,Kinh Tế,Nữ,73,3.5981822,22,Chưa Đạt,89
+DH5230149,Võ Thị Nhi,Luật,Nam,63,3.9400547,12,Chưa Đạt,90
+DH5220150,Phạm Thị Lan,Du Lịch,Nữ,37,2.6580513,28,Đạt,73
+DH5200151,Vũ Thị Tùng,Kinh Tế,Nữ,109,2.5148141,11,Đạt,95
+DH5240152,Trần Tuấn,Xây Dựng,Nam,67,2.7893953,21,Chưa Đạt,91
+DH5220153,Vũ Văn Giang,Xây Dựng,Nữ,46,3.8722763,24,Chưa Đạt,87
+DH5180154,Trần Em,Kinh Tế,Nữ,103,2.5528255,21,Chưa Đạt,86
+DH5230155,Phạm Quân,Xây Dựng,Nữ,87,2.3577757,29,Đạt,51
+DH5150156,Võ Thị Hùng,CNTT,Nam,112,1.9615618,7,Chưa Đạt,66
+DH5240157,Nguyễn Em,Ngôn Ngữ Anh,Nữ,105,2.773485,7,Đạt,95
+DH5170158,Huỳnh Hương,Xây Dựng,Nam,140,3.4361594,7,Chưa Đạt,97
+DH5170159,Dương Văn Giang,Xây Dựng,Nam,127,3.6977975,6,Chưa Đạt,98
+DH5220160,Đặng Quân,Xây Dựng,Nữ,78,3.5554993,18,Đạt,100
+DH5200161,Ngô Thị Nhi,Ngôn Ngữ Anh,Nam,100,2.9954355,4,Đạt,78
+DH5190162,Hồ Giang,CNTT,Nữ,112,2.6709204,9,Chưa Đạt,75
+DH5150163,Phạm Văn Sơn,Điện Tử,Nam,137,3.9828687,12,Đạt,89
+DH5200164,Lý Thị Lan,Du Lịch,Nam,66,1.8356268,21,Chưa Đạt,56
+DH5220165,Vũ Lan,CNTT,Nữ,51,2.591068,26,Chưa Đạt,79
+DH5220166,Huỳnh Thị Yến,Kinh Tế,Nam,104,3.496134,11,Chưa Đạt,93
+DH5180167,Đỗ Văn Tùng,Ngôn Ngữ Anh,Nữ,111,3.6044378,17,Chưa Đạt,87
+DH5160168,Phạm Thị Minh,Xây Dựng,Nam,105,3.9965189,11,Chưa Đạt,92
+DH5150169,Vũ Văn Sơn,Luật,Nam,133,2.6509597,2,Đạt,71
+DH5190170,Nguyễn Hương,Điện Tử,Nam,111,2.159616,24,Đạt,61
+DH5220171,Bùi Văn Bình,Điện Tử,Nữ,84,2.5741487,25,Chưa Đạt,94
+DH5210172,Lý Thị Quân,Ngôn Ngữ Anh,Nữ,51,1.5320649,13,Chưa Đạt,69
+DH5230173,Dương Văn Sơn,Du Lịch,Nữ,48,3.1323607,26,Đạt,80
+DH5210174,Đặng Thị Em,Xây Dựng,Nữ,63,1.8122307,13,Chưa Đạt,58
+DH5210175,Lê Khánh,Kinh Tế,Nam,30,1.6453127,2,Đạt,66
+DH5180176,Huỳnh Văn Dũng,Du Lịch,Nam,131,2.5215304,4,Chưa Đạt,73
+DH5150177,Bùi Thị Phát,Ngôn Ngữ Anh,Nữ,130,1.7413616,27,Chưa Đạt,75
+DH5180178,Lê Thị Quân,Xây Dựng,Nữ,137,1.6305783,26,Chưa Đạt,77
+DH5180179,Huỳnh Thị Hùng,Du Lịch,Nam,133,2.7521589,0,Chưa Đạt,71
+DH5150180,Trần Văn Lan,Ngôn Ngữ Anh,Nam,132,3.6118126,4,Chưa Đạt,96
+DH5200181,Phạm Giang,Du Lịch,Nữ,125,3.5537388,23,Chưa Đạt,85
+DH5210182,Đặng Văn Hương,Luật,Nam,125,2.7598968,29,Chưa Đạt,75
+DH5220183,Hồ Thị An,CNTT,Nam,54,1.7649109,26,Đạt,78
+DH5200184,Ngô Minh,Du Lịch,Nam,86,3.6001933,19,Chưa Đạt,87
+DH5170185,Đỗ Dũng,Xây Dựng,Nữ,115,2.1850247,1,Chưa Đạt,64
+DH5210186,Bùi Văn Hương,Điện Tử,Nam,110,3.2939858,25,Đạt,97
+DH5170187,Đỗ Châu,Xây Dựng,Nữ,127,2.1837368,24,Đạt,66
+DH5200188,Vũ Thị Tùng,Du Lịch,Nam,103,3.646881,10,Chưa Đạt,95
+DH5200189,Hoàng Văn Nhi,Luật,Nam,123,3.9453502,6,Chưa Đạt,89
+DH5190190,Phan Thị Bình,Kinh Tế,Nữ,123,2.6339452,26,Chưa Đạt,75
+DH5240191,Huỳnh Văn Vy,Du Lịch,Nam,106,1.5196201,11,Đạt,50
+DH5230192,Lê Văn Phát,CNTT,Nữ,82,2.2716439,13,Đạt,69
+DH5210193,Hồ Văn Hương,Ngôn Ngữ Anh,Nữ,108,2.0396032,14,Chưa Đạt,71
+DH5190194,Lý An,Luật,Nữ,149,3.6925218,17,Chưa Đạt,95
+DH5190195,Võ Văn Giang,Ngôn Ngữ Anh,Nam,106,2.7351966,18,Chưa Đạt,89
+DH5240196,Võ Thị Nhi,Luật,Nữ,45,3.913823,12,Đạt,89
+DH5220197,Đặng Văn Hùng,Xây Dựng,Nữ,84,3.4984572,4,Chưa Đạt,97
+DH5210198,Đặng Văn An,Xây Dựng,Nữ,63,2.035869,26,Chưa Đạt,53
+DH5200199,Trần Văn Tùng,CNTT,Nam,92,3.7436054,5,Chưa Đạt,85
+DH5160200,Đỗ Yến,Điện Tử,Nam,100,2.9600325,3,Chưa Đạt,93
+DH5170201,Nguyễn Văn Hương,Du Lịch,Nam,141,2.1508079,13,Chưa Đạt,72
+DH5220202,Lý Văn Hùng,Điện Tử,Nam,127,1.6795077,24,Chưa Đạt,69
+DH5220203,Đỗ Tuấn,Kinh Tế,Nam,92,3.5884025,27,Chưa Đạt,96
+DH5240204,Hoàng Văn Giang,CNTT,Nam,124,3.268837,30,Chưa Đạt,86
+DH5160205,Đặng Thị Giang,CNTT,Nữ,150,1.5731713,20,Đạt,70
+DH5210206,Bùi Minh,Luật,Nam,56,2.8802934,6,Đạt,84
+DH5200207,Bùi Văn Hương,Kinh Tế,Nam,58,2.0525784,26,Chưa Đạt,51
+DH5160208,Lê Thị Yến,Du Lịch,Nữ,104,3.8467019,1,Chưa Đạt,89
+DH5190209,Huỳnh Hùng,CNTT,Nữ,124,2.5765872,13,Đạt,76
+DH5180210,Bùi Thị Tùng,Xây Dựng,Nữ,100,2.891179,24,Chưa Đạt,87
+DH5180211,Hoàng Thị Quân,Ngôn Ngữ Anh,Nữ,107,2.569734,26,Chưa Đạt,78
+DH5150212,Vũ Thị Dũng,Luật,Nữ,111,1.954519,6,Chưa Đạt,69
+DH5180213,Hồ Văn Phát,Xây Dựng,Nam,118,2.9165764,30,Đạt,74
+DH5180214,Ngô Thị Bình,Luật,Nữ,138,3.7705748,27,Đạt,85
+DH5200215,Vũ Nhi,Luật,Nữ,74,3.9354558,26,Đạt,92
+DH5150216,Ngô Nhi,Luật,Nữ,133,3.0490024,0,Chưa Đạt,87
+DH5230217,Phạm Văn Bình,Điện Tử,Nam,92,2.5366964,9,Đạt,72
+DH5160218,Dương Khánh,Du Lịch,Nữ,142,1.9631013,7,Đạt,50
+DH5230219,Vũ Em,Du Lịch,Nam,48,1.94194,14,Chưa Đạt,50
+DH5170220,Phạm Văn Hương,Du Lịch,Nam,116,2.5882468,22,Đạt,85
+DH5240221,Dương Thị Khánh,Ngôn Ngữ Anh,Nữ,115,3.2812452,2,Chưa Đạt,98
+DH5220222,Hồ Văn Châu,Du Lịch,Nam,110,2.4935327,27,Chưa Đạt,54
+DH5180223,Trần Văn Tùng,CNTT,Nữ,141,2.683911,20,Đạt,82
+DH5190224,Nguyễn Khánh,Luật,Nam,139,2.8557527,19,Đạt,87
+DH5230225,Đặng Văn Em,Du Lịch,Nữ,118,2.6376579,17,Đạt,71
+DH5210226,Hồ Khánh,Điện Tử,Nữ,78,3.7407243,24,Chưa Đạt,90
+DH5180227,Hoàng Thị Lan,Luật,Nữ,104,2.408884,3,Đạt,59
+DH5230228,Phan Văn Nhi,Ngôn Ngữ Anh,Nữ,55,3.5822098,30,Chưa Đạt,94
+DH5200229,Phan Thị Vy,Du Lịch,Nam,108,1.6941437,28,Đạt,67
+DH5160230,Huỳnh Văn Hương,CNTT,Nữ,131,1.8833275,12,Đạt,71
+DH5170231,Trần Em,Điện Tử,Nữ,128,1.9098139,18,Đạt,75
+DH5170232,Ngô Khánh,Điện Tử,Nữ,111,3.2693377,15,Đạt,88
+DH5190233,Lê Thị Châu,Kinh Tế,Nam,114,3.1231112,21,Đạt,74
+DH5160234,Ngô Thị Yến,Kinh Tế,Nam,137,2.23408,26,Chưa Đạt,70
+DH5220235,Nguyễn Thị Hương,Du Lịch,Nam,67,1.5831814,8,Đạt,80
+DH5230236,Bùi Văn Sơn,Kinh Tế,Nam,83,3.7450795,2,Đạt,89
+DH5150237,Bùi Văn Hùng,Luật,Nữ,132,3.1259274,6,Đạt,76
+DH5150238,Huỳnh Văn Minh,Luật,Nữ,146,2.8044784,19,Đạt,74
+DH5180239,Lý Văn Hùng,CNTT,Nam,116,3.9005623,14,Chưa Đạt,91
+DH5240240,Võ Bình,Xây Dựng,Nữ,57,3.6044483,16,Đạt,90
+DH5180241,Huỳnh Thị Châu,Kinh Tế,Nữ,140,1.8995564,30,Chưa Đạt,69
+DH5170242,Dương Thị Tuấn,Ngôn Ngữ Anh,Nữ,141,3.5666199,5,Đạt,98
+DH5160243,Trần Minh,Luật,Nữ,141,3.1667247,5,Chưa Đạt,87
+DH5190244,Dương Văn Châu,Kinh Tế,Nam,112,1.815318,26,Đạt,73
+DH5210245,Vũ Văn Hùng,CNTT,Nữ,117,2.8106294,3,Chưa Đạt,88
+DH5190246,Lê Thị An,Xây Dựng,Nữ,114,3.0040197,24,Đạt,87
+DH5170247,Dương Thị Châu,Điện Tử,Nữ,116,3.0623043,12,Chưa Đạt,73
+DH5200248,Nguyễn Văn Quân,Điện Tử,Nam,59,3.3934617,4,Chưa Đạt,89
+DH5210249,Hoàng Thị Bình,Du Lịch,Nam,41,3.5874848,30,Đạt,99
+DH5240250,Nguyễn Văn Khánh,Điện Tử,Nam,71,1.6681923,6,Chưa Đạt,54
+DH5210251,Huỳnh Thị Tuấn,Du Lịch,Nam,62,3.094102,15,Chưa Đạt,89
+DH5190252,Hồ Bình,Kinh Tế,Nam,102,2.1761289,6,Đạt,75
+DH5150253,Lý Văn Tuấn,Kinh Tế,Nữ,120,3.4657364,11,Chưa Đạt,90
+DH5230254,Ngô Văn An,Xây Dựng,Nam,93,3.0827997,25,Đạt,70
+DH5160255,Đỗ Văn Lan,Du Lịch,Nữ,133,3.2010512,15,Đạt,96
+DH5210256,Nguyễn Văn Em,Ngôn Ngữ Anh,Nữ,55,3.848462,16,Chưa Đạt,97
+DH5150257,Lý Văn Minh,Du Lịch,Nữ,135,3.3479025,15,Chưa Đạt,100
+DH5240258,Đỗ Sơn,Kinh Tế,Nữ,74,2.9621608,10,Đạt,73
+DH5160259,Đỗ Văn Hùng,Kinh Tế,Nữ,139,3.8889043,8,Chưa Đạt,95
+DH5190260,Huỳnh Tuấn,Du Lịch,Nam,136,3.0020487,11,Đạt,86
+DH5230261,Bùi Phát,CNTT,Nam,50,1.6626581,5,Chưa Đạt,52
+DH5190262,Đặng Giang,Luật,Nữ,111,3.335919,25,Đạt,89
+DH5240263,Đặng Văn An,Luật,Nam,77,2.3916802,29,Đạt,66
+DH5180264,Huỳnh Vy,Điện Tử,Nữ,108,3.6299028,13,Đạt,93
+DH5190265,Lê Thị An,Ngôn Ngữ Anh,Nữ,144,1.7342434,0,Đạt,78
+DH5200266,Võ Thị Khánh,Xây Dựng,Nữ,30,3.7966645,9,Chưa Đạt,98
+DH5210267,Phạm Thị Khánh,Xây Dựng,Nữ,37,3.482925,30,Chưa Đạt,85
+DH5150268,Dương Tùng,Điện Tử,Nam,127,3.0871787,10,Chưa Đạt,72
+DH5170269,Dương Văn Bình,Kinh Tế,Nữ,141,2.0975854,20,Đạt,71
+DH5240270,Lý Thị Hương,Ngôn Ngữ Anh,Nam,81,2.7123103,25,Chưa Đạt,89
+DH5160271,Dương Thị Yến,Luật,Nam,118,1.6848286,3,Chưa Đạt,68
+DH5240272,Lý Tùng,Kinh Tế,Nữ,86,2.671908,23,Đạt,79
+DH5220273,Đỗ Thị Yến,Luật,Nam,122,1.8196738,10,Chưa Đạt,52
+DH5160274,Đặng An,Du Lịch,Nữ,103,1.8700162,27,Chưa Đạt,79
+DH5210275,Huỳnh Giang,Du Lịch,Nữ,97,2.2482479,1,Đạt,59
+DH5180276,Lý Văn Khánh,Luật,Nữ,140,3.6050577,14,Chưa Đạt,87
+DH5240277,Lý Văn Dũng,Luật,Nam,95,3.51274,10,Chưa Đạt,94
+DH5210278,Hoàng Lan,Kinh Tế,Nữ,108,3.6434588,28,Đạt,85
+DH5240279,Hồ Thị Châu,Xây Dựng,Nam,86,3.9016786,5,Chưa Đạt,90
+DH5150280,Lý Văn Bình,Xây Dựng,Nữ,128,2.814214,1,Chưa Đạt,82
+DH5200281,Lê Thị Dũng,Du Lịch,Nữ,68,2.3497865,19,Chưa Đạt,63
+DH5150282,Nguyễn Thị An,Du Lịch,Nữ,143,2.9002445,28,Đạt,74
+DH5160283,Trần Thị Châu,Xây Dựng,Nam,103,1.9922283,15,Đạt,69
+DH5230284,Phan Thị Châu,CNTT,Nam,42,3.5501738,15,Đạt,99
+DH5200285,Vũ Dũng,CNTT,Nữ,79,2.5180135,18,Đạt,92
+DH5160286,Dương Thị Phát,Điện Tử,Nam,101,3.9912624,13,Chưa Đạt,85
+DH5200287,Ngô Văn Em,Du Lịch,Nữ,108,3.766632,28,Chưa Đạt,89
+DH5180288,Huỳnh Hùng,Ngôn Ngữ Anh,Nữ,105,3.990756,28,Chưa Đạt,90
+DH5180289,Hoàng Thị Hùng,Kinh Tế,Nam,101,3.170687,15,Chưa Đạt,76
+DH5220290,Trần Văn Quân,Kinh Tế,Nam,108,3.7887735,11,Chưa Đạt,90
+DH5180291,Hồ Sơn,Luật,Nữ,133,3.1653624,30,Đạt,86
+DH5150292,Võ Châu,Xây Dựng,Nữ,133,2.6111193,27,Chưa Đạt,77
+DH5240293,Phạm Em,Du Lịch,Nam,75,1.5629996,22,Đạt,60
+DH5170294,Lý Văn Phát,Xây Dựng,Nam,121,2.3650331,3,Đạt,63
+DH5200295,Đỗ Văn Phát,CNTT,Nữ,126,3.1278763,20,Chưa Đạt,85
+DH5160296,Ngô Nhi,Xây Dựng,Nữ,106,2.224889,19,Đạt,57
+DH5200297,Hồ Sơn,Luật,Nam,44,1.6824682,0,Chưa Đạt,73
+DH5170298,Đặng Thị Hương,Luật,Nữ,115,3.5282447,14,Đạt,85
+DH5180299,Vũ Thị Dũng,Du Lịch,Nam,117,1.532049,18,Chưa Đạt,55
+DH5220300,Đặng Thị Em,CNTT,Nam,113,2.7253852,2,Chưa Đạt,72
+DH5170301,Trần Thị Giang,Kinh Tế,Nam,133,2.3094144,15,Đạt,57
+DH5210302,Trần Thị Yến,Ngôn Ngữ Anh,Nam,73,3.0576391,7,Đạt,88
+DH5150303,Ngô Văn Quân,Ngôn Ngữ Anh,Nữ,131,2.5158408,9,Đạt,74
+DH5190304,Đặng Văn Em,Kinh Tế,Nam,104,3.181254,10,Chưa Đạt,71
+DH5180305,Hoàng Văn Yến,Luật,Nữ,139,1.568078,18,Đạt,66
+DH5200306,Trần Thị Hùng,Ngôn Ngữ Anh,Nam,117,3.1044803,18,Chưa Đạt,76
+DH5160307,Võ Khánh,Luật,Nam,109,3.0542414,30,Đạt,86
+DH5220308,Huỳnh Thị Nhi,Ngôn Ngữ Anh,Nữ,81,2.0657945,19,Đạt,55
+DH5190309,Vũ Văn An,Ngôn Ngữ Anh,Nữ,149,3.153908,20,Đạt,79
+DH5170310,Đỗ Văn Vy,Luật,Nữ,109,1.8507881,0,Đạt,74
+DH5240311,Võ Dũng,Xây Dựng,Nữ,33,2.789544,13,Chưa Đạt,94
+DH5220312,Đỗ Thị Châu,Ngôn Ngữ Anh,Nam,122,2.5242817,19,Chưa Đạt,77
+DH5190313,Hồ An,Du Lịch,Nam,110,2.5475767,27,Chưa Đạt,84
+DH5220314,Hồ Thị An,Du Lịch,Nữ,50,3.1425843,21,Đạt,84
+DH5150315,Hoàng Yến,Luật,Nam,107,3.2379894,4,Đạt,87
+DH5220316,Hồ Văn Minh,Du Lịch,Nữ,58,2.7085795,6,Đạt,84
+DH5220317,Phạm Văn Tùng,Xây Dựng,Nữ,98,2.151268,0,Chưa Đạt,67
+DH5170318,Đỗ Hương,Điện Tử,Nam,105,3.9394484,24,Đạt,87
+DH5150319,Trần Thị Lan,CNTT,Nam,106,3.1208317,5,Đạt,86
+DH5210320,Vũ Thị Dũng,Ngôn Ngữ Anh,Nữ,113,1.8333412,18,Đạt,56
+DH5230321,Phan Văn Phát,Ngôn Ngữ Anh,Nữ,47,2.4077833,7,Chưa Đạt,69
+DH5200322,Ngô Văn Vy,Xây Dựng,Nam,128,3.0471878,6,Đạt,70
+DH5230323,Bùi Văn Giang,Xây Dựng,Nam,40,2.192872,30,Chưa Đạt,64
+DH5160324,Hồ Tùng,CNTT,Nam,130,3.2330973,1,Chưa Đạt,91
+DH5200325,Lê Văn Sơn,Luật,Nam,86,1.5880117,21,Chưa Đạt,67
+DH5240326,Đặng Phát,CNTT,Nữ,81,2.7254155,12,Đạt,83
+DH5180327,Bùi Thị Bình,Xây Dựng,Nữ,115,1.566504,5,Đạt,68
+DH5220328,Trần Hương,CNTT,Nam,75,3.8245234,14,Đạt,86
+DH5190329,Phạm Thị Lan,Xây Dựng,Nam,109,2.5573153,1,Chưa Đạt,95
+DH5160330,Võ Văn Tùng,Kinh Tế,Nam,117,2.8868327,17,Đạt,85
+DH5200331,Đỗ Văn Tùng,Luật,Nữ,51,1.6543219,5,Chưa Đạt,68
+DH5150332,Trần Khánh,Xây Dựng,Nam,105,2.5031867,14,Chưa Đạt,93
+DH5220333,Huỳnh Văn Châu,Điện Tử,Nam,126,2.9563708,10,Đạt,72
+DH5150334,Huỳnh Văn Lan,Du Lịch,Nam,121,3.2300143,14,Chưa Đạt,87
+DH5240335,Nguyễn Yến,Kinh Tế,Nam,52,1.9783351,0,Chưa Đạt,65
+DH5190336,Vũ Thị Hương,Ngôn Ngữ Anh,Nam,148,3.1290703,5,Chưa Đạt,89
+DH5200337,Hồ Quân,Kinh Tế,Nam,45,3.3570185,1,Chưa Đạt,87
+DH5240338,Võ Văn Dũng,CNTT,Nam,112,1.7724948,2,Chưa Đạt,75
+DH5230339,Bùi Văn An,Điện Tử,Nữ,87,2.7188387,22,Chưa Đạt,89
+DH5240340,Đỗ Văn Nhi,Du Lịch,Nữ,110,3.3801658,7,Chưa Đạt,85
+DH5210341,Vũ Văn Sơn,Xây Dựng,Nữ,125,3.5786645,1,Đạt,85
+DH5240342,Phan Thị Em,Kinh Tế,Nam,42,3.875946,26,Chưa Đạt,89
+DH5200343,Đặng Văn Nhi,Luật,Nam,59,3.5009832,2,Đạt,99
+DH5160344,Ngô Giang,Du Lịch,Nam,118,3.878441,10,Chưa Đạt,100
+DH5150345,Đỗ Văn Quân,Luật,Nữ,105,2.9757838,12,Chưa Đạt,86
+DH5190346,Bùi Thị Phát,Điện Tử,Nam,109,3.9802523,23,Đạt,90
+DH5190347,Phan Thị Quân,Luật,Nam,117,3.042095,6,Đạt,92
+DH5230348,Ngô Thị Minh,Điện Tử,Nữ,100,2.6174688,13,Đạt,81
+DH5170349,Dương Văn Tùng,Kinh Tế,Nam,104,3.632066,3,Chưa Đạt,99
+DH5230350,Dương Thị Phát,Du Lịch,Nữ,87,2.8882723,3,Đạt,87
+DH5200351,Phạm Nhi,Ngôn Ngữ Anh,Nữ,45,3.9077897,8,Đạt,95
+DH5150352,Phạm Thị Khánh,Kinh Tế,Nam,148,2.8460221,28,Chưa Đạt,92
+DH5230353,Nguyễn Văn Châu,Ngôn Ngữ Anh,Nam,78,3.5217605,12,Chưa Đạt,94
+DH5200354,Ngô Thị Hùng,CNTT,Nam,123,1.5680888,30,Chưa Đạt,54
+DH5240355,Huỳnh Thị Dũng,Xây Dựng,Nam,54,2.2499301,19,Đạt,70
+DH5170356,Phan Phát,Ngôn Ngữ Anh,Nam,106,3.1869273,13,Đạt,85
+DH5220357,Võ Thị Yến,Kinh Tế,Nữ,64,2.323757,17,Đạt,66
+DH5170358,Vũ Văn Tuấn,Kinh Tế,Nữ,144,3.064542,2,Đạt,72
+DH5180359,Dương Thị Vy,Xây Dựng,Nam,125,3.0244703,4,Đạt,81
+DH5150360,Đỗ Văn Khánh,Du Lịch,Nam,113,1.8954751,5,Chưa Đạt,58
+DH5210361,Trần Giang,CNTT,Nam,80,3.1989563,23,Chưa Đạt,85
+DH5210362,Vũ Thị Lan,Du Lịch,Nam,88,2.2368422,20,Chưa Đạt,67
+DH5240363,Hoàng Văn Dũng,Xây Dựng,Nam,96,1.8122382,9,Chưa Đạt,69
+DH5160364,Bùi Khánh,Du Lịch,Nam,106,2.7866864,8,Đạt,76
+DH5240365,Phạm Văn Minh,Luật,Nam,123,1.9664743,18,Đạt,67
+DH5230366,Vũ Thị Khánh,Xây Dựng,Nam,37,3.6640594,6,Chưa Đạt,98
+DH5240367,Phan Văn Quân,Ngôn Ngữ Anh,Nữ,49,2.4906976,15,Chưa Đạt,55
+DH5230368,Huỳnh Thị Hùng,Du Lịch,Nữ,123,3.4857264,6,Đạt,98
+DH5190369,Đặng Văn An,Du Lịch,Nữ,134,3.2392278,4,Đạt,97
+DH5230370,Ngô Văn Nhi,Điện Tử,Nữ,103,3.68529,27,Chưa Đạt,88
+DH5180371,Đặng Thị Em,Xây Dựng,Nữ,137,3.1297436,5,Đạt,94
+DH5230372,Hồ Hùng,Du Lịch,Nam,33,2.2807674,9,Đạt,65
+DH5240373,Nguyễn Văn Hùng,Du Lịch,Nữ,66,3.704447,4,Đạt,97
+DH5150374,Trần Thị Nhi,Ngôn Ngữ Anh,Nam,134,3.16629,4,Đạt,94
+DH5190375,Lê Thị Quân,Du Lịch,Nữ,106,3.109571,23,Chưa Đạt,87
+DH5150376,Vũ Thị Nhi,CNTT,Nữ,136,2.9825976,16,Đạt,94
+DH5170377,Huỳnh Thị Quân,Ngôn Ngữ Anh,Nữ,127,3.3596644,18,Chưa Đạt,96
+DH5190378,Dương Thị Minh,Kinh Tế,Nữ,126,3.2093797,29,Đạt,91
+DH5240379,Đặng Văn Khánh,Xây Dựng,Nam,44,2.5836685,8,Đạt,93
+DH5180380,Bùi Thị Lan,CNTT,Nữ,112,2.8202672,6,Đạt,89
+DH5190381,Bùi Thị Quân,Du Lịch,Nữ,132,3.639724,8,Chưa Đạt,87
+DH5160382,Phạm Thị Nhi,Điện Tử,Nữ,113,1.6484101,18,Chưa Đạt,67
+DH5160383,Ngô Giang,Du Lịch,Nữ,121,3.534981,30,Chưa Đạt,95
+DH5190384,Vũ Văn Minh,CNTT,Nam,143,1.527077,2,Chưa Đạt,65
+DH5170385,Trần Văn Phát,Luật,Nam,117,1.9953601,6,Đạt,62
+DH5170386,Phan Thị Hùng,Điện Tử,Nữ,114,3.7955945,18,Chưa Đạt,91
+DH5170387,Hồ Thị Sơn,CNTT,Nữ,102,2.2982912,7,Chưa Đạt,66
+DH5190388,Phạm Văn Hương,CNTT,Nữ,127,2.8961987,1,Chưa Đạt,89
+DH5150389,Ngô Thị Giang,Luật,Nữ,144,3.1088915,29,Đạt,81
+DH5190390,Dương Văn Châu,Xây Dựng,Nam,112,1.5319946,16,Đạt,52
+DH5170391,Hồ Minh,Xây Dựng,Nữ,118,1.5468624,5,Đạt,55
+DH5230392,Võ Văn Phát,Luật,Nữ,50,3.2102299,15,Đạt,92
+DH5170393,Đặng Dũng,Điện Tử,Nam,148,2.5575771,5,Đạt,89
+DH5160394,Lê Thị Yến,CNTT,Nữ,127,2.9584649,18,Đạt,83
+DH5200395,Phạm Văn Tuấn,Xây Dựng,Nữ,92,2.8663945,24,Đạt,88
+DH5180396,Nguyễn Thị An,CNTT,Nữ,125,1.5739744,30,Đạt,62
+DH5240397,Ngô Thị Bình,Ngôn Ngữ Anh,Nữ,83,1.860182,2,Chưa Đạt,60
+DH5220398,Huỳnh Thị Sơn,Ngôn Ngữ Anh,Nam,101,2.9488473,8,Đạt,74
+DH5220399,Hồ Văn Em,Ngôn Ngữ Anh,Nữ,124,1.664337,10,Chưa Đạt,79
+DH5170400,Đặng Văn Hùng,Xây Dựng,Nam,119,2.8047519,14,Chưa Đạt,79
+DH5230401,Trần Vy,Điện Tử,Nam,86,1.9672995,21,Đạt,74
+DH5200402,Võ Lan,Kinh Tế,Nam,99,3.0722165,7,Chưa Đạt,92
+DH5160403,Hồ Văn Minh,Xây Dựng,Nam,143,1.7876053,9,Đạt,76
+DH5160404,Nguyễn Châu,Du Lịch,Nữ,118,1.6595272,0,Chưa Đạt,70
+DH5170405,Hoàng Thị Em,Ngôn Ngữ Anh,Nam,124,2.8809748,15,Chưa Đạt,85
+DH5210406,Ngô Quân,Du Lịch,Nữ,46,2.4759705,0,Đạt,53
+DH5150407,Phan Thị Hương,Luật,Nam,137,2.8467498,9,Chưa Đạt,93
+DH5170408,Nguyễn Thị Lan,CNTT,Nữ,138,2.8031607,27,Chưa Đạt,74
+DH5230409,Võ Châu,Kinh Tế,Nữ,79,2.7141795,1,Chưa Đạt,92
+DH5190410,Vũ Vy,Ngôn Ngữ Anh,Nam,111,1.9465625,6,Đạt,73
+DH5180411,Lý Thị Châu,Luật,Nam,104,3.8696234,20,Chưa Đạt,88
+DH5190412,Đặng Giang,Kinh Tế,Nam,136,1.5470744,27,Chưa Đạt,50
+DH5150413,Bùi Vy,Ngôn Ngữ Anh,Nữ,142,2.6256838,6,Đạt,87
+DH5230414,Võ Châu,CNTT,Nam,127,3.9896758,17,Chưa Đạt,91
+DH5230415,Đặng Châu,Kinh Tế,Nữ,99,2.5325928,23,Đạt,80
+DH5220416,Vũ Văn Dũng,Ngôn Ngữ Anh,Nam,31,3.5126305,15,Chưa Đạt,90
+DH5220417,Hoàng Dũng,CNTT,Nữ,50,2.1908705,12,Đạt,55
+DH5190418,Hồ Văn Sơn,Luật,Nam,125,2.3966324,24,Chưa Đạt,60
+DH5150419,Hồ Thị Hùng,Ngôn Ngữ Anh,Nam,148,2.3423433,5,Chưa Đạt,52
+DH5210420,Phan Thị Yến,CNTT,Nữ,33,1.9985213,22,Chưa Đạt,76
+DH5220421,Phạm Thị Hùng,CNTT,Nữ,31,2.8940406,27,Đạt,90
+DH5190422,Dương Nhi,Xây Dựng,Nữ,150,2.888836,4,Đạt,93
+DH5210423,Lý Thị Em,Kinh Tế,Nữ,115,3.2663217,27,Chưa Đạt,97
+DH5220424,Nguyễn Văn Phát,Ngôn Ngữ Anh,Nam,78,2.4564648,25,Đạt,63
+DH5200425,Nguyễn Thị Sơn,Luật,Nam,107,3.0527554,26,Đạt,71
+DH5160426,Nguyễn Văn Minh,Luật,Nam,112,2.0570455,5,Đạt,71
+DH5220427,Hồ Lan,Điện Tử,Nữ,50,1.9348645,29,Đạt,64
+DH5220428,Ngô Tuấn,Điện Tử,Nữ,100,1.604505,17,Chưa Đạt,66
+DH5160429,Hồ Văn Phát,Du Lịch,Nữ,118,3.109764,9,Đạt,78
+DH5210430,Bùi Thị Hương,Ngôn Ngữ Anh,Nữ,79,2.4372756,14,Chưa Đạt,54
+DH5210431,Phan Văn Hương,Xây Dựng,Nữ,70,3.1630611,6,Đạt,95
+DH5180432,Phan Hương,Xây Dựng,Nữ,101,1.8322119,8,Đạt,76
+DH5230433,Hoàng Thị Hùng,CNTT,Nam,66,3.3530612,10,Chưa Đạt,86
+DH5160434,Đỗ Thị Yến,Ngôn Ngữ Anh,Nữ,115,2.190122,12,Chưa Đạt,72
+DH5240435,Huỳnh Minh,Ngôn Ngữ Anh,Nam,68,2.6653938,9,Đạt,81
+DH5190436,Lê Hương,Du Lịch,Nam,103,2.1770797,14,Đạt,56
+DH5170437,Ngô Văn Hương,Ngôn Ngữ Anh,Nữ,146,1.7496226,6,Đạt,77
+DH5190438,Vũ Bình,Du Lịch,Nữ,118,3.4753056,5,Đạt,89
+DH5240439,Nguyễn Thị Châu,Ngôn Ngữ Anh,Nữ,64,3.9612043,7,Chưa Đạt,97
+DH5190440,Đặng Văn Phát,Điện Tử,Nữ,149,2.7764196,26,Chưa Đạt,76
+DH5160441,Lý Văn Bình,Ngôn Ngữ Anh,Nam,120,2.703367,22,Chưa Đạt,70
+DH5160442,Dương Văn Tuấn,Ngôn Ngữ Anh,Nữ,126,1.7382373,29,Đạt,76
+DH5160443,Lê Văn Sơn,Điện Tử,Nữ,137,3.0940368,25,Đạt,77
+DH5230444,Trần Văn Yến,CNTT,Nữ,33,2.8240426,14,Đạt,71
+DH5160445,Phan Văn Em,CNTT,Nữ,116,3.1728873,2,Chưa Đạt,94
+DH5160446,Võ Văn Nhi,Ngôn Ngữ Anh,Nam,144,3.7503946,6,Chưa Đạt,86
+DH5200447,Dương Thị Phát,Du Lịch,Nam,53,2.912897,25,Đạt,82
+DH5210448,Vũ Văn Dũng,CNTT,Nam,64,2.6860318,19,Đạt,79
+DH5190449,Đặng Văn Giang,Kinh Tế,Nam,139,3.2095022,10,Chưa Đạt,100
+DH5190450,Đặng Nhi,Ngôn Ngữ Anh,Nữ,117,2.8703134,1,Chưa Đạt,88
+DH5200451,Lê Tuấn,CNTT,Nữ,81,1.7884818,1,Đạt,68
+DH5150452,Võ Khánh,Kinh Tế,Nam,119,3.954899,11,Chưa Đạt,96
+DH5240453,Lê Thị Quân,Xây Dựng,Nữ,100,3.6011739,12,Đạt,96
+DH5190454,Ngô Hương,Ngôn Ngữ Anh,Nữ,128,3.116984,8,Đạt,87
+DH5170455,Nguyễn Văn Tùng,Du Lịch,Nam,134,2.2624195,21,Đạt,70
+DH5190456,Hồ Văn Phát,Ngôn Ngữ Anh,Nữ,114,1.8464241,28,Chưa Đạt,53
+DH5220457,Hoàng Văn Vy,Du Lịch,Nữ,46,3.9328349,11,Chưa Đạt,98
+DH5170458,Phạm Thị Giang,Điện Tử,Nam,118,1.7724555,18,Chưa Đạt,64
+DH5170459,Nguyễn Văn Khánh,CNTT,Nữ,120,3.252573,6,Đạt,92
+DH5190460,Lê Thị Dũng,CNTT,Nữ,110,2.4684708,16,Đạt,65
+DH5210461,Dương Văn An,Ngôn Ngữ Anh,Nữ,58,2.498678,21,Chưa Đạt,59
+DH5210462,Phạm Thị Giang,Ngôn Ngữ Anh,Nam,60,3.3554416,13,Chưa Đạt,100
+DH5180463,Vũ Thị Khánh,CNTT,Nam,139,2.5624518,1,Đạt,77
+DH5160464,Võ Văn An,Xây Dựng,Nữ,127,3.1160817,24,Đạt,83
+DH5230465,Dương Minh,Xây Dựng,Nam,125,2.6269498,23,Chưa Đạt,95
+DH5180466,Phạm Nhi,Luật,Nam,121,3.432725,30,Chưa Đạt,96
+DH5170467,Hồ Thị An,Xây Dựng,Nữ,139,2.0677748,5,Chưa Đạt,74
+DH5190468,Vũ Thị Lan,Ngôn Ngữ Anh,Nữ,107,1.8721423,27,Chưa Đạt,51
+DH5210469,Vũ Văn Vy,Luật,Nam,124,3.102798,0,Chưa Đạt,81
+DH5200470,Nguyễn Tùng,Điện Tử,Nam,84,3.8601575,17,Chưa Đạt,85
+DH5150471,Lý Thị Minh,Du Lịch,Nam,109,3.578237,9,Chưa Đạt,88
+DH5160472,Phan Thị Hùng,Luật,Nam,100,3.4179168,8,Đạt,85
+DH5240473,Bùi Văn Em,CNTT,Nam,117,3.4997191,21,Chưa Đạt,91
+DH5180474,Lê Sơn,Ngôn Ngữ Anh,Nam,139,1.670055,14,Chưa Đạt,50
+DH5160475,Đỗ An,Xây Dựng,Nữ,112,3.9975257,20,Đạt,89
+DH5220476,Ngô Văn Tuấn,Kinh Tế,Nữ,93,3.582749,14,Chưa Đạt,95
+DH5170477,Huỳnh Thị Dũng,Ngôn Ngữ Anh,Nữ,100,3.3551514,11,Đạt,99
+DH5240478,Lê Thị An,Điện Tử,Nam,44,1.9467791,21,Chưa Đạt,70
+DH5210479,Phan Lan,Luật,Nữ,124,1.5296285,27,Đạt,66
+DH5170480,Lý Văn Yến,Điện Tử,Nam,112,3.2872267,25,Đạt,99
+DH5210481,Bùi Thị Tuấn,Ngôn Ngữ Anh,Nữ,39,2.250763,27,Chưa Đạt,73
+DH5170482,Phạm Thị Dũng,Luật,Nữ,111,3.1573076,12,Chưa Đạt,74
+DH5170483,Phạm Văn Phát,Điện Tử,Nam,143,2.8044863,8,Chưa Đạt,85
+DH5210484,Bùi Thị Lan,Du Lịch,Nữ,86,3.1591063,29,Chưa Đạt,89
+DH5220485,Trần Thị Phát,Xây Dựng,Nữ,88,3.4829795,23,Đạt,85
+DH5160486,Bùi Em,Du Lịch,Nữ,121,1.528588,6,Chưa Đạt,59
+DH5240487,Đặng Văn Tùng,Kinh Tế,Nữ,67,3.921033,1,Chưa Đạt,98
+DH5200488,Phạm Thị Giang,Xây Dựng,Nam,32,3.2262933,5,Chưa Đạt,95
+DH5180489,Vũ Thị Hùng,Xây Dựng,Nữ,125,2.1342995,23,Chưa Đạt,59
+DH5230490,Huỳnh Văn Hương,Kinh Tế,Nam,103,1.6884699,27,Chưa Đạt,52
+DH5230491,Phạm Văn Lan,Điện Tử,Nam,93,1.5306724,11,Chưa Đạt,62
+DH5230492,Dương Văn Châu,Ngôn Ngữ Anh,Nữ,128,2.7161784,24,Chưa Đạt,94
+DH5220493,Bùi Văn Dũng,Luật,Nữ,122,3.9809442,19,Chưa Đạt,90
+DH5170494,Dương Thị Tùng,Kinh Tế,Nam,123,3.9120166,24,Chưa Đạt,91
+DH5160495,Đặng Thị Minh,Du Lịch,Nam,122,3.209239,19,Đạt,87
+DH5230496,Phan Tùng,Xây Dựng,Nữ,88,3.1156225,29,Chưa Đạt,72
+DH5160497,Phan Văn Tuấn,Xây Dựng,Nữ,118,2.2973871,22,Đạt,77
+DH5150498,Phan Thị Hương,Du Lịch,Nam,117,3.9399903,12,Đạt,90
+DH5220499,Đặng Vy,CNTT,Nữ,51,1.990484,1,Chưa Đạt,72
+DH5240500,Huỳnh Thị Quân,Luật,Nữ,86,3.2708895,13,Đạt,93
